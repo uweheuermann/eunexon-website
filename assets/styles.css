@@ -656,3 +656,9 @@ h3 {
         right: calc(50% - 64px);
     }
 }
+
+/* Premium-Schildchen an Funktionskarten (Produktseite) */
+.badge-premium {
+    margin-left: 6px;
+    vertical-align: 2px;
+}
